@@ -1,0 +1,29 @@
+baseURL = "https://yaoxinyan798.github.io/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh"
+title = "??????"
+theme = "PaperMod"
+paginate = 5
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowCodeCopyButtons = true
+  description = "????????"
+
+[params.homeInfoParams]
+  Title = "???????"
+  Content = "???????????????????????"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/"
+
+[outputs]
+  home = ["HTML", "RSS"]
+
+[markup.highlight]
+  style = "dracula"
+  lineNos = false
